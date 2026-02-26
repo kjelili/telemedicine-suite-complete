@@ -1,0 +1,25 @@
+# Core Streamlit
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.17.0
+
+# Date/Time Utilities
+python-dateutil>=2.8.2
+
+# Security (for password hashing - basic implementation)
+# Note: For production, consider using bcrypt or argon2
+# bcrypt>=4.0.0
+
+# Optional: Database support (uncomment if migrating from JSON)
+# psycopg2-binary>=2.9.0  # PostgreSQL
+# mysql-connector-python>=8.0.0  # MySQL
+# sqlalchemy>=2.0.0  # ORM
+
+# Optional: Email support (uncomment if needed)
+# smtplib  # Built-in Python module
+# email-validator>=2.0.0
